@@ -39,7 +39,7 @@ sections:
       text: |
         Peer-reviewed and accepted journal articles. Citation details and acceptance status follow the [current CV](/uploads/resume.pdf).
         
-        - **此消彼长：生育住院医保支付方式改革对住院与门诊服务的影响.** 王小倩、马旌搏、吕有吉 (2026). *保险研究*, 接收待刊.
+        - **生育住院医保支付方式改革对住院与门诊服务的影响.** 王小倩、马旌搏、吕有吉 (2026). *保险研究* (10): 111–127. [论文详情](https://qikan.cqvip.com/Qikan/Article/Detail?id=7205031146).
         
         - **The Role of the Health Effect in Estimating the Willingness to Pay for Long-Term Care Insurance.** Zining Liu, Youji Lyu, Yi Yao, and Wei Zheng (2026). *Journal of Risk and Insurance* 93(2): 419–454. [DOI](https://doi.org/10.1111/jori.70032).
         
@@ -82,8 +82,6 @@ sections:
     content:
       title: "Working Papers"
       text: |
-        - **Grandchild Care and Grandparents’ Health.** Youji Lyu. Revise and resubmit at *Health Economics*.
-        
         - **Clan Culture and Commercial Health Insurance Demand.** Yuxuan Li and Youji Lyu. Revise and resubmit at *Applied Economics*; presented at the 2025 WRIEC Conference.
         
         - **Social Health Insurance and Socioeconomic Inequalities in Health: Evidence from China.** Yuxuan Li, Youji Lyu, and Wei Zheng. Revise and resubmit at *The Geneva Papers on Risk and Insurance – Issues and Practice*.
@@ -97,6 +95,8 @@ sections:
         - **专利质押与企业脱虚向实——来自专利质押融资试点的证据.** 康凯、吕有吉. 工作论文.
         
         - **财政资金杠杆效应的放大器——保险服务科创的新理论与新发现.** 郑伟、吕有吉. 工作论文.
+        
+        - **Grandchild Care and Grandparents’ Health.** Youji Lyu. *Working in Progress* (Presented in PKU and NKU).
     design:
       columns: 1
 
